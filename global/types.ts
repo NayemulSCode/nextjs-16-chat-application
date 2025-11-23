@@ -2,7 +2,7 @@ export type TPost = {
   id: string;
   author: string;
   content: string;
-  reactions: TReaction[];
+  reactions: { [key: string]: string };
 };
 
 export type TReaction = {
