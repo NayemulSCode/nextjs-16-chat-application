@@ -42,6 +42,11 @@ io.on("connection", (socket) => {
   socket.on("stop-typing", () => {
     socket.broadcast.emit("stop-typing", socket.id);
   });
+  // handle reactions
+  socket.on("reaction", (data) => {
+    // Broadcast reaction to all clients
+    io.emit("reaction", data);
+  });
   socket.on("disconnect", () => {
     console.log("User disconnected:", socket.id);
     connectedUsers.delete(socket.id);

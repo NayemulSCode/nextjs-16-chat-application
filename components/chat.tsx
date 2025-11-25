@@ -168,7 +168,7 @@ const ChatContainer = () => {
   return (
     <div className="flex flex-col h-full p-4">
       <div className="flex items-center justify-between mb-4">
-        <h1 className="text-2xl font-bold">Chat Room</h1>
+        <h1 className="text-2xl font-bold">Public Chat Room</h1>
         <div className="flex items-center gap-4">
           {/* Connection Status */}
           <div className="flex items-center gap-2">

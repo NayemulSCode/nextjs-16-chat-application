@@ -1,10 +1,11 @@
 import Layout from "@/components/layout";
+import ShowcasePage from "@/components/ShowcasePage";
 
 export default function Home() {
   return (
     <Layout>
-      <h1>Real time chat app with socket.io</h1>
       {/* Home Page */}
+      <ShowcasePage />
     </Layout>
   );
 }

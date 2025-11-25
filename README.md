@@ -16,11 +16,11 @@ localReactions jeta UI তে দেখানোর জন্য পুরো re
 }
 
 userReactions jeta এই message-এ বর্তমান user কোন emoji react করেছে sei object
-{
-"❤️": "currentUserId"
-}
+{ "👍": ["user1", "user2"], "❤️": ["user3","user4"] }
 
 Server থেকে আসা event এ nomuna:
+
+{ messageId: "msg1", emoji: "👍", action: "add", userId: "user4" }
 {
 postId: "...",
 emoji: "❤️",
